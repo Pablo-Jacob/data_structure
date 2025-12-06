@@ -1,0 +1,2 @@
+===== LISTA ENLAZADA =====
+ [5]  ->  [2]  -> NULL
